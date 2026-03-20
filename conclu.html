@@ -1,0 +1,162 @@
+<!DOCTYPE HTML>
+<!--
+	Stellar by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Modélisation</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1>Modélisation des pièces</h1>
+						<p>Les astuces de modélisation mises en place pendant le projet sont explicitées ci-dessous.</p>
+					</header>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Content -->
+							<section id="content" class="main">
+								<h2>Les anti-wobble (Créo)</h2>
+								<p>
+								Après le traumatisme des premières pièces complexes à mesurer et à concevoir sous Créo, une pièce assez simple à permis de mettre en place une concstruction par point. En effet, de profil quasi-constant et relativement simple, les anti-wobbles se prêtent facilement au jeu.<br>
+								Tous les points de mesure ont été reporté dans un fichier excel en utilisant le .stl de la pièce fourni par Dagoma et l'outil "Analyser" de Créo : 
+								<span class="image main"><img src="images/mod1.jpg" alt="" /></span>
+								Cette liste de point a ensuite été transféré dans une nouvelle pièce Créo grâce à l'option "Création de point par repère" :
+								<span class="image main"><img src="images/mod2.jpg" alt="" /></span>
+								Le nuage de point a ensuite permis de créer facilement et rapidement le profil de la pièce :
+								<span class="image main"><img src="images/mod2.jpg" alt="" /></span>
+								Cette technique, apprise de manière auto-didacte, a été une découverte pour nous. Nous voyons donc maintenant ses possibilités (rapidité pour des pièces à géométrie complexe mais petite) mais aussi ses limites (modification d'exquisse complexe et compréhension ardue pour un personne extérieure). 
+							</section>
+
+							<section id="content" class="main">
+								<h2>Face avant et face arrière</h2>
+								<p>
+								La face avant et arrière de l'imprimante se ressemblent fortement. "Un coup etait à jouer" concernant ces deux pièces !<br>
+								En effet, un côté de la pièce a été côté puis l'autre a tout simplement été symétrisé pour faciliter le travail. Ainsi, si on modifie quelques côtes, le travail n'est pas doublé par une erreur de conception basique :
+								<span class="image main"><img src="images/mod3.png" alt="" /></span>
+								Cette même esquisse a ensuite été réutilisée pour créé la face arrière de la machine : il en résulte donc un gain de temps. C'est par ce genre de petites astuces qu'on arrive à modéliser plus rapidement et solidement, comme l'executerait tout bon travailleur en bureau d'étude !
+							
+							</section>
+							<section id="content" class="main">
+								<h2>Modélisation de la pièce en surfacique</h2>
+								<p>
+								Tous les deux friands de western, nous avons statué que modéliser en surfacique un chapeau de cowboy serait idéal. Il est interessant de définir comment ce chapeau a été modélisé puisque le surfacique est quelque chose de nouveaux pour nous. <br>
+								Nous avons d'abord esquissé un cercle représentant la forme de base du chapeau. Sur ce cercle, 6 points ont été rajoutés.
+								<span class="image main"><img src="images/surf1.jpg" alt="" /></span>
+								Après, les points ont été déplacés alternativement vers le haut ou vers le bas, puis, une courbe a été définie par ces 6 points décalés.
+								<span class="image main"><img src="images/surf2.jpg" alt="" /></span>
+								Le contour a ensuite été rempli grâce à la fonction adéquat pour donner le résultat suivant :
+								<span class="image main"><img src="images/surf3.jpg" alt="" /></span>
+								Une fois un plan décalé créé, un ovale représentant le corps du chapeau a été esquissé. Cette esquisse a donné lieu à une extrusion jusqu'à la "casquette" du chapeau.
+								<span class="image main"><img src="images/surf4.jpg" alt="" /></span>
+								Encore une fois, le contour du haut du chapeau a été fermé par la fonction remplissage (sinon le chapeau ne protegerait pas de la pluie !)
+								<span class="image main"><img src="images/surf5.jpg" alt="" /></span>
+								Les deux formes séparées ont été assemblées puis des congés ont été créé pour donner un aspect réel.
+								<span class="image main"><img src="images/surf6.jpg" alt="" /></span>
+								Finalement, en épaissisant à 3mm cette peau obtenue en surfacique, nous obtenons un formidable chapeau.
+								<span class="image main"><img src="images/surf7.jpg" alt="" /></span>
+								En appliquant un matériaux cuir sur notre joli chapeau et en le posant sur la table du saloon, on obtient le résultat suivant :
+								<span class="image main"><img src="images/surf8.jpg" alt="" /></span>
+
+
+								
+ 							</section>	
+
+						<!-- Content -->
+							<section id="content" class="main">
+								<h2>Exemple de réalisation de chanfrein</h2>
+								<p>
+								C'est un fait, les pièces de cette imprimantes 3D sont dures à analyser et reconstruire. A des fins esthétiques et par soucis technique (pièce de l'imprimante elles-mêmes imprimées) de nombreux chanfreins et dépouilles ornent les pièces. Outre le fait de compliquer les mesures (même sur les .stl), ces éléments ne sont pas simple à reproduire à l'identique. C'est d'ailleurs pourquoi parfois, des approximations ont été faite (mais la majorité des pièces modélisées restent quasi exacte).<br>
+								Prenons l'exemple des supports latéraux du plateau qui sont révélateurs de nombreux chanfreins effectués sur les pièces. En effet, plutôt que de selectionner une arête, la plupart des chanfrein on été réalisé de la facon suivante.<br>
+								Un plan est créé en prenant appui sur la pièce, par trois points, deux droites, ect, ...
+								<span class="image main"><img src="images/mod10.png" alt="" /></span>
+								Une extrusion négative est ensuite effectuée en partant de ce plan afin d'obtenir un chanfrein particulier, par exemple à un croisement de plusieurs surfaces.
+								<span class="image main"><img src="images/mod11.png" alt="" /></span>
+								La majorité des chanfreins ont été réalisé de la sorte. Cela a posé quelques difficulté car, parfois, nous étions obligé de nous baser sur des chanfreins pour continuer la modélisation. Aucun autre "chemin de modélisation" ne nous permettaient d'opérer les chanfreins en finition de pièce, comme nous l'avions scupulusement appris au cours de nos formations précédentes. Cette particularité fais aussi que la modélisation des pièces a été un réel défi de reflexion (l'arborescence peut ressembler à du "bricolage de modélisation" mais cela n'était pas réellement possible autrement).
+ 							</section>
+
+							<section id="content" class="main">
+								<h2>Exemple d'utilisation de l'atelier Generative Shape Design</h2>
+								<p>
+								Les TD de l'UV TN20 nous ont permis d'appréhender l'atelier surfacique de Catia. En utilisant les notions vues pour la création de ressorts paramétrés, nous avons pu facilement créer nos coupleurs (qui lient moteurs et tiges filetées).<br>
+								Une hélice a d'abord été créée en donnant un pas, un point de départ et une hauteur à suivre :
+								<span class="image main"><img src="images/mod21.png" alt="" /></span>
+								On ordonne ensuite à une esquisse rectangulaire de suivre le tracé afin d'effectuer une rainure rectangulaire dans la pièce :
+								<span class="image main"><img src="images/mod22.png" alt="" /></span>
+								L'atelier Generative Shape Design a aussi été utilisé pour la création de la buse de la tête d'impression avec l'option remplissage. Par exemple :
+								<span class="image main"><img src="images/mod23.png" alt="" /></span>
+								L'utilisation du surfacique nous est maintenant familière plutôt que de composer avec les fonctions congé et chanfrein comme auparavant. C'est un très bon point dans notre approche de la conception pour notre future carrière. Cela nous offre de nouvelles possibilités de conception.
+ 							</section>
+
+							<section id="content" class="main">
+								<h2>Symetriser pour avancer</h2>
+								<p>
+								Dans notre stratégie de modélisation, un part non-négligeable est représentée par la similitude entre certaines pièces. En effet, si on prend l'exemple de support d'axe (pour la "nacelle d'impression"), on s'apercoit qu'une base est la même et que c'est seulement le support moteur qui a des fonctions en plus par rapport à son homologue droit.
+								<span class="image main"><img src="images/mod24.png" alt="" /></span>
+								C'est pourquoi la pièce du dessus a été réutilisée comme base pour modéliser celle du dessous. Pour ce faire, elle a été symétrisée puis isolée et ont y a rajouter des modifications permettant le maintien du moteur en place :					<span class="image main"><img src="images/mod25.png" alt="" /></span>
+								
+ 							</section>
+
+					</div>
+								<footer class="major">
+									<ul class="actions special">
+										<li><a href=https://imprimantedagomadiscoeasy200.000webhostapp.com class="button">Revenir à la page principale</a></li>
+									</ul>
+								</footer>
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<h2>Présentation de l'UV TN20</h2>
+							<p>A l'issue de cet enseignement, l'étudiant doit être capable de créer des représentations graphiques numériques afin de supporter la collaboration lors des activités de conception. Cet enseignement permet notamment aux étudiants de maîtriser les bases des logiciels de CAO et la méthodologie "squelette".</p>
+							<ul class="actions">
+								<li><a href=https://demeter.utc.fr/portal/pls/portal30/enseignement.consultation_enseig_dyn.show?p_arg_names=p_code_uv&p_arg_values=TN20&p_arg_names=p_diplo&p_arg_values=ING class="button" target="_blank">Plus d'information sur TN20</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2>Université de Technologie de Compiègne</h2>
+							<dl class="alt">
+								<dt>Addresse</dt>
+								<dd>Rue Roger Couttolenc &bull; 60200 &bull; Compiègne</dd>
+								<dt>Téléphone</dt>
+								<dd>03 44 23 44 23</dd>
+								<dt>Email</dt>
+								<dd>srp@utc.fr</a></dd>
+								<dt>Plan</dt>
+								<dd><a href=https://www.utc.fr/fileadmin/user_upload/SITE-UTC/documents/Documentations/2019/PlanCompletUTC2019.pdf target="_blank"> Cliquez pour voir le plan </a></dd>
+
+							</dl>
+							<ul class="icons">
+								<li><a href=https://twitter.com/utcompiegne?lang=fr class="icon brands fa-twitter alt" target="_blank"><span class="label">Twitter</span></a></li>
+								<li><a href=https://www.facebook.com/utcompiegne/ class="icon brands fa-facebook-f alt" target="_blank"><span class="label">Facebook</span></a></li>
+								<li><a href=https://www.instagram.com/utcompiegne/?hl=fr class="icon brands fa-instagram alt" target="_blank"><span class="label">Instagram</span></a></li>
+
+							</ul>
+						</section>
+						<p class="copyright">&copy; <a href="https://www.linkedin.com/in/thomas-berthou-70b187147/" target="_blank">Thomas BERTHOU</a> &bull; <a href="https://www.linkedin.com/in/meven-menou/" target="_blank" >Meven MENOU</a> &bull; 2020</p> 
+					</footer>					
+
+
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

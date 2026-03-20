@@ -1,0 +1,207 @@
+<!DOCTYPE HTML>
+<!--
+	Stellar by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Assemblage</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1>Assemblage des composants</h1>
+						<p>L'étape finale du projet est résumé ici !</p>
+					</header>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Content -->
+							<section id="content" class="main">
+								
+								<h2>Un choix lié à la conception des pièces</h2>
+								<p>Catia est un logiciel qui peut apparaitre un peu rustique au premier abord, mais contrairement à d'autre logiciel de CAO, il a l'avantage d'être relativement stable lors d'assemblage avec beaucoup de pièce. <br>
+									C'est pourquoi il a été choisi pour l'assemblage de notre système (un stage de deux mois et demi de l'un des membres a aussi pesé dans la balance). <br>
+									Il s'est donc avéré naturel de concevoir le squelette servant de base à l'assemblage sous Catia.
+								</p>
+							
+							</section>
+							<section id="content" class="main">
+								
+								<h2>Création d'un nouveau squelette paramétré</h2>
+								<p>N’ayant pas anticipé l’ajout de paramètres permettant d’ajuster la longueur et la hauteur d’impression du système modélisé, la première version du squelette était composée de points, de plan et de droites cotées indépendamment les unes par rapport aux autres.
+								<span class="image main"><img src="images/sklt1.png" alt="" /></span>
+								Nous avons donc créé une deuxième version où la modification d’une seule côte permet d’ajuster toutes les distances sur l’axe Y et l’axe Z (longueur et hauteur d’impression). Ceci est possible grâce à une cotation symétrique par rapport aux set géométrique central.
+								<span class="image main"><img src="images/sklt4.png" alt="" /></span>
+								Notre modèle contient des paramètres liant le positionnement et la cotation des pièces sur l’axe y et l’axe z. Ils permettent d’ajuster les dimensions d’impression de l’imprimante.<br>
+								<span class="image main"><img src="images/ass5.jpg" alt="" /></span>
+								<span class="image main"><img src="images/ass6.jpg" alt="" /></span>
+								<span class="image main"><img src="images/ass7.jpg" alt="" /></span>
+								<span class="image main"><img src="images/ass8.jpg" alt="" /></span>
+
+								Ici, nous pouvons voir une version de l’imprimante où les paramètres de longueur et de hauteur ont été augmentés. La zone d’impression est donc elle-aussi augmentée, cela peut par exemple permettre de réaliser des pièces ayant de grandes dimensions. <br><br>
+								Par exemple ici, nous une version de l'imprimante permettant d'imprimer une aile d'avion.
+								<span class="image main"><img src="images/ass9.png" alt="" /></span>
+
+							Ainsi, la méthodologie squelette est parfaitement utilisée dans le cadre de notre projet. Plutôt que de simplement avoir un squelette de positionnement, le notre a des fonctions paramétables comme la longueur et la largeur d'impression. </p>
+
+							
+							</section>
+							<section id="content" class="main">
+								
+								<h2>Non représentation des éléments d'assemblage</h2>
+								<p>Nous avons choisis de ne pas nous attarder à ajouter tous les éléments de visserie tel que les vis et les écrous. En effet, cette tâche qui doit être faite en fin de projet, lorsque l'assemblage ne bouge plus, prend énormément de temps. <br> Nous avons totalement fini l'assemblage pendant les vacances de noel et nous aurions donc du ajouter les vis à ce moment là. Considérant notre projet déjà assez complexe et plus chronophage que prévu, en pleine période de révision des finaux, nous n'avons pas inseré les éléments de fixation à l'assemblage. Cette étape est un plus mais n'a aucun intérét pédagogique par rapport au temps qu'elle prend. <br>
+									C'est d'ailleurs à cause de cette problématique de temps que beaucoup d'entreprise choisisent de ne pas représenter les vis et écrous dans leurs conception. 
+								<span class="image main"><img src="images/ASS2.png" alt="" /></span>
+																
+							</p>
+							</section>
+
+
+							<section id="content" class="main">
+
+								
+								<h2><a href="pop.html">Rendus</a> de modélisation</h2>
+								<p> Pour rappel, voici quelques photographies de la machine Dagoma DiscoEasy200 :
+									<span class="image main"><img src="images/main1.jpg" alt="" /></span>
+									<span class="image main"><img src="images/main2.jpg" alt="" /></span>
+									<span class="image main"><img src="images/main3.jpg" alt="" /></span>
+									<span class="image main"><img src="images/main4.jpg" alt="" /></span>
+								<p>Et voici quelques rendus de notre projet d'abord en fond blanc ...
+								<span class="image normal"><img src="images/ass1.jpg" alt="" /></span>
+								<span class="image normal"><img src="images/ass2.jpg" alt="" /></span>
+								<span class="image normal"><img src="images/ass3.jpg" alt="" /></span>
+								<span class="image normal"><img src="images/ass4.jpg" alt="" /></span>
+								... puis avec des tests de rendus réaliste en condition réelle sur des bureaux :
+								<span class="image normal"><img src="images/desk1.jpg" alt="" /></span>
+								<span class="image normal"><img src="images/desk5.jpg" alt="" /></span>
+
+							Nota : sans carte graphique sur nos pc personnels, nous n'avons pu essayer de faire de multiple essais de rendu (chacun d'eux prenaient 15 minutes)
+							</section>
+
+
+							<section id="content" class="main">
+								
+								<h2>Rendu 3D</h2>
+								<p>L'insertion d'un rendu 3D au code HTML est optionel. S'apercevant avec monsieur Bricogne que le plugin de visualisation HTML des fichiers Catia ne marchait plus, nous avons décidé d'uploader notre assemblage sur une librairie 3D. Grâce à Sketchfab, nous avons pu importer en format .igs notre assemblage (réduit donc à une seule pièce) pour pouvoir l'int2grer à notre site.<br><br>
+								Pour tourner le modèle, cliquez dessus et maintenez en bougeant la souris.<br>
+								Pour déplacer le modèle, maintenez et bougez la molette de la souris.<br>
+								Pour zoomer ou dezoomer, scrollez avec la molette de la souris.<br>									
+<div class="sketchfab-embed-wrapper" align="center">
+    <iframe title="A 3D model" width="100%" height="500" src="https://sketchfab.com/models/95f3fef7e0e840c2813930f30683888d/embed?autospin=0.2&amp;autostart=1" frameborder="0" allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+
+<p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;">
+    <a href="https://sketchfab.com/3d-models/dagoma-discoeasy-200-95f3fef7e0e840c2813930f30683888d?utm_medium=embed&utm_source=website&utm_campaign=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">Dagoma DiscoEasy 200</a>
+    by <a href="https://sketchfab.com/meven_menou?utm_medium=embed&utm_source=website&utm_campaign=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">meven_menou</a>
+    on <a href="https://sketchfab.com?utm_medium=embed&utm_source=website&utm_campaign=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a>
+</p>
+</div>
+							</section>
+
+							<section id="content" class="main">
+
+								
+								<h2> Mise en scène de nos deux pièces surfaciques </h2>
+								<p> Tout d'abord, voici un rendu de notre imprimante avec le chapeau de cowboy fait sur Catia :
+									<span class="image normal"><img src="images/western.jpg" alt="" /></span>
+								Et ici un rendu avec le vase "artistique" fait sur Créo puis transfére en .stp dans notre assemblage :
+								<span class="image normal"><img src="images/poterie.jpg" alt="" /></span>
+
+							</section>
+
+							<section id="content" class="main">
+								
+								<h2>Mise en plan</h2>
+								<p>Afin de permettre une approche rapide de notre conception par le papier, différentes mises en plan (assemblage et pièces particulière) ont été faites. Une mise en plan est disponible en .pdf en cliquant sur l'apercu suivant : 
+									<a href="images/Mise en plan TN20 imprimante 3D.pdf" target="_blank" ><span class="image main"><img src="images/pdf.jpg" alt="" /></span></a>
+																
+							</p>
+							</section>
+														<section id="content" class="main">
+								
+								<h2>Conclusion post-assemblage et rendus</h2>
+								<p>TN20 est une UV indispensable au futur ingénieur diplômé de l'UTC. En voici quelques raisons qui nous sont apparus évidentes tout au long du projet et à la finalisation de celui-ci : <br><br>
+
+								- Respect des consignes :<br>
+								Respecter les directives donnés par un professeur dans le cadre d'un projet est similaire à ce que nous allons vivre en expériences dans nos prochaines entreprises : il faudra se conformer aux règles et habitudes de celle-ci dans l'organisation de la conception, des fichiers, des échanges, ...<br>
+								Nombre de pièces minimum : OK (+ plus qu'il n'en faut) <br>
+								Rapport nombre de pièces Catia/Créo : OK <br>
+								Echange de pièce au format neutre .stp : OK <br>
+								Utilisation de la méthodologie squelette : OK (+ paramétrisation de celui-ci) <br>
+								Pièce surfacique : OK <br>
+								Rendus réalistes : Ok <br>
+								Présentation orale complète (composition, nommage pièce, nomenclature, fonctionnement, squelette, stratégies, répartition travail) : Ok <br>
+								Site web HTML (Wix ou Wordpress interdits) : OK (+ réutilisation et modification d'un template libre de droit, + deux easter egg) <br>
+								<br><br>
+								- Travail en groupe :<br>
+								Travailler en groupe n'est jamais évident. La collaboration entre les acteurs doit être définie dès le début pour éviter les déconvenues  et terminer un projet d'une telle envergure. Thomas et moi sommes sérieux et impliqués dans notre formation. En choisissant d'exécuter un projet complexe, nous avons voulu nous challenger et sortir de notre zone de confort. Nous sommes fiers d'avoir réussi à produire une CAO solide et stable malgré le nombre de pièces mais surtout les sources différentes (Créo, stp, pièce téléchargées, squelette, pièce Catia en contexte, ...). Nous avons certes passé du temps mais la finalité en valait le coup.<br>
+								Pour ce faire, nous avons dû  créer une synergie de travail (notamment à distance) et de suivre le planning initialement prévu.
+								<br><br>
+								- Apport de l'UV :<br>
+								Outre les apports évident concernant le travail de groupe pour de la conception, cette UV nous a permis de passer un nouveau cap en termes de conception numérique. Nous avons découvert le surfacique, et sans totalement le maitriser, nous en voyons les possibilités énormes sur deux logiciels différents. La méthodologie squelette a également été bien utilisée dans notre cas (paramétrisation possible) alors que c'était quelque chose de totalement nouveau pour nous. Les connaissances  prises en cours magistraux sont toujours utiles. <br>
+								Maintenant initié à la méthodologie squelette et au surfacique, nous nous sentons plus à l'aise et valorisé pour nos recherches de stage TN09, TN10 et même premier emploi lié à la conception. Nous vous remercions pour cela. <br>
+
+
+
+																
+
+
+					</div>
+								<footer class="major">
+									<ul class="actions special">
+										<li><a href=https://imprimantedagomadiscoeasy200.000webhostapp.com class="button">Revenir à la page principale</a></li>
+									</ul>
+								</footer>
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<h2>Présentation de l'UV TN20</h2>
+							<p>A l'issue de cet enseignement, l'étudiant doit être capable de créer des représentations graphiques numériques afin de supporter la collaboration lors des activités de conception. Cet enseignement permet notamment aux étudiants de maîtriser les bases des logiciels de CAO et la méthodologie "squelette".</p>
+							<ul class="actions">
+								<li><a href=https://demeter.utc.fr/portal/pls/portal30/enseignement.consultation_enseig_dyn.show?p_arg_names=p_code_uv&p_arg_values=TN20&p_arg_names=p_diplo&p_arg_values=ING class="button" target="_blank">Plus d'information sur TN20</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2>Université de Technologie de Compiègne</h2>
+							<dl class="alt">
+								<dt>Addresse</dt>
+								<dd>Rue Roger Couttolenc &bull; 60200 &bull; Compiègne</dd>
+								<dt>Téléphone</dt>
+								<dd>03 44 23 44 23</dd>
+								<dt>Email</dt>
+								<dd>srp@utc.fr</a></dd>
+								<dt>Plan</dt>
+								<dd><a href=https://www.utc.fr/fileadmin/user_upload/SITE-UTC/documents/Documentations/2019/PlanCompletUTC2019.pdf target="_blank"> Cliquez pour voir le plan </a></dd>
+
+							</dl>
+							<ul class="icons">
+								<li><a href=https://twitter.com/utcompiegne?lang=fr class="icon brands fa-twitter alt" target="_blank"><span class="label">Twitter</span></a></li>
+								<li><a href=https://www.facebook.com/utcompiegne/ class="icon brands fa-facebook-f alt" target="_blank"><span class="label">Facebook</span></a></li>
+								<li><a href=https://www.instagram.com/utcompiegne/?hl=fr class="icon brands fa-instagram alt" target="_blank"><span class="label">Instagram</span></a></li>
+
+							</ul>
+						</section>
+						<p class="copyright">&copy; <a href="https://www.linkedin.com/in/thomas-berthou-70b187147/" target="_blank">Thomas BERTHOU</a> &bull; <a href="https://www.linkedin.com/in/meven-menou/" target="_blank" >Meven MENOU</a> &bull; 2020</p> 
+					</footer>	
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

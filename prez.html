@@ -1,0 +1,166 @@
+<!DOCTYPE HTML>
+<!--
+	Stellar by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Présentation de l'imprimante 3D</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1>Présentation de l'imprimante 3D</h1>
+						<p>Dans cette partie, un présentation de la machine est faite afin d'en comprendre les rouages.</p>
+					</header>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Content -->
+							<section id="content" class="main">
+								<h2>Un modèle d'imprimante grand public</h2>
+								<p>
+								L’imprimante DiscoEasy200 de chez Dagoma est un imprimante 3D pouvant utiliser du fil PLA. Elle a un volume d’impression de 200x200x200mm avec une précision jusqu’à 100 microns. Son encombrement général est de 370x370x370mm. <br>
+								Le principe de fonctionnement est le suivant :<br>
+								-	On engage du fil dans l’extrudeur<br>
+								-	L’extrudeur pousse le fil jusqu’à la tête d’impression et déroule la bobine<br>
+								-	Le fil est chauffé par une résistance dans la tête d’impression et passe dans une buse<br>
+								-	La buse dépose du fil sur le plateau et par addition de couche, on peut créer des objets <br>
+
+								Notre modèle est une imprimante de type cartésienne. A l’instar des imprimante delta (avec une un plateau triangulaire), la tête d’impression se déplace grâce à une poulie crantée sur X, à une poulie crantée sur le plateau pour l’axe Y et la hauteur Z est possible grâce à un système vis/écrou. <br>
+								Un fonctionnement en timelapse permet de se rendre compte du fonctionnement de ce type d'imprimante :
+								<video class="videocenter" controls>
+								<source src="images/video1.mp4" type="video/mp4">
+								</video>
+								</span>	
+
+								<br>
+
+								Comme dit plus haut, cette imprimante se veut grand public. Elle est peu chère (pour un produit totalement français) et se décline en deux versions : une montée et une autre en pièce détachée donc moins chère. Son montage son utilisation se veut très simple et c'est ce qui a fait sa popularité. Son montage l'est tout autant comme le montre le timelapse suivant : <br>
+								<video class="videocenter"  controls>
+								<source src="images/video2.mp4" type="video/mp4">
+								</video>
+								</span>
+
+								<br>
+
+								C'est donc un modèle que l'on retrouve chez de nombreux particulier mais aussi des lycées et universités. Par exemple, c'est grâce à ce modèle que j'ai pu commencer l'impression 3D en IUT GMP car nous en possédions deux en libre service.
+							</section>
+
+						<!-- Content -->
+							<section id="content" class="main">
+								<h2>Les nombreux sous-ensembles</h2>
+								<p>
+								Etant assez complexe, notre projet de rétro-conception ne comporte pas moins de 10 sous-ensembles. Un sous-ensemble est un assemblage de pièce qui se mouvoient en même temps lorsque l'une d'entre elle bouge. <br>
+								Afin de déterminer rapidement ces sous-ensembles, nous avons travaillé de la façon suivante : <br> Nous observions l’imprimante et faisions bouger ses parties. Sur un tableau blanc, les noms des pièces étaient notés : <br>
+								<span class="image main"><img src="images/prez1.jpg" alt="" /></span>
+								Après avoir écrit une première fois les sous-ensembles, nous avons vérifié à plusieurs reprise la cohérence de nos visualisations jusqu’à trouver les bonnes réponses. <br>
+								Il est interessant de s'interesser à quelques sous-ensembles de la machine pour comprendre son fonctionement.<br>
+								Le sous-ensemble S1 bâti (celui qui fait la liason au sol et maintient les autres pièces) :								
+								<span class="image main"><img src="images/prez4.jpg" alt="" /></span>
+								Le sous-ensemble S6 guidage axe X (qui permet de bouger la tête d'impression sur deux axes):		
+								<span class="image main"><img src="images/prez7.jpg" alt="" /></span>
+								Le sous-ensemble S8 tête d'impression (conduit le fil, le chauffe et le dépose via la buse):		
+								<span class="image main"><img src="images/prez8.jpg" alt="" /></span>
+								On arrive donc à la série de sous-ensembles suivant :		
+								<span class="image normal"><img src="images/prez9.jpg" alt="" /></span>
+								Le nombre de sous-ensembles est bien représentatif de la quantité de pièce que compose notre système et donc de sa complexité de modélisation, de paramétrage et d'assemblage.
+
+
+							</section>
+
+						<!-- Content -->
+							<section id="content" class="main">
+								<h2>Le graphe des liaisons</h2>
+								<p>
+									Juste après avoir déterminé les sous-ensembles, encore avec un tableau blanc, nous avons tracé une première version du graphe des liaisons. Après de multiples vérifications, un premier graphe était trouvé.
+									<span class="image main"><img src="images/prez2.jpg" alt="" /></span>
+
+									Cependant des doutes subsistaient concernant les liaisons pivot entre bâti et axe de moteur ainsi que les entrainements par courroie. Ces derniers ont été approximés par liaison poulie/courroie (après avoir pensé à encastrement/linéaire rectiligne, crémaillère, …) en accord avec notre professeur <a href="https://www.linkedin.com/in/kevin-lepetit-43b38398/ ">Kévin Lepetit</a>. <br>
+									Un graphe des liaisons permet donc de comprendre comment fonctionne notre imprimante :
+									<span class="image main"><img src="images/prez3.png" alt="" /></span>				
+							</section>
+							
+							</section>
+							<section id="content" class="main">
+								<h2>Nomenclature</h2>
+								<p>
+								Le nombre de sous-ensembles est représentatif de la grande nomenclature qui suit :
+
+								<span class="image normal"><img src="images/prez10.jpg" alt="" /></span>
+								Veuillez noter la dénomination des pièces qui est scupulusement respectée lors de la CAO afin d'organiser le travail au mieux.
+							</p>
+								
+
+							<section id="content" class="main">
+								
+								<h2>Présentation orale</h2>
+								<p>Toutes les informations énoncées plus haut ont été présentés lors de la soutenance orale. Pour accéder au diaporama de celle-ci, cliquez sur le rendu ci dessous :
+									<a href="images/Présentation projet - Thomas BERTHOU & Meven MENOU.pptx" target="_blank" ><span class="image main"><img src="images/ppt.jpg" alt="" /></span></a>
+																
+							</p>
+							</section>
+					</div>
+
+
+
+								<footer class="major">
+									<ul class="actions special">
+										<li><a href=https://imprimantedagomadiscoeasy200.000webhostapp.com class="button">Revenir à la page principale</a></li>
+									</ul>
+								</footer>
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<h2>Présentation de l'UV TN20</h2>
+							<p>A l'issue de cet enseignement, l'étudiant doit être capable de créer des représentations graphiques numériques afin de supporter la collaboration lors des activités de conception. Cet enseignement permet notamment aux étudiants de maîtriser les bases des logiciels de CAO et la méthodologie "squelette".</p>
+							<ul class="actions">
+								<li><a href=https://demeter.utc.fr/portal/pls/portal30/enseignement.consultation_enseig_dyn.show?p_arg_names=p_code_uv&p_arg_values=TN20&p_arg_names=p_diplo&p_arg_values=ING class="button" target="_blank">Plus d'information sur TN20</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2>Université de Technologie de Compiègne</h2>
+							<dl class="alt">
+								<dt>Addresse</dt>
+								<dd>Rue Roger Couttolenc &bull; 60200 &bull; Compiègne</dd>
+								<dt>Téléphone</dt>
+								<dd>03 44 23 44 23</dd>
+								<dt>Email</dt>
+								<dd>srp@utc.fr</a></dd>
+								<dt>Plan</dt>
+								<dd><a href=https://www.utc.fr/fileadmin/user_upload/SITE-UTC/documents/Documentations/2019/PlanCompletUTC2019.pdf target="_blank"> Cliquez pour voir le plan </a></dd>
+
+							</dl>
+							<ul class="icons">
+								<li><a href=https://twitter.com/utcompiegne?lang=fr class="icon brands fa-twitter alt" target="_blank"><span class="label">Twitter</span></a></li>
+								<li><a href=https://www.facebook.com/utcompiegne/ class="icon brands fa-facebook-f alt" target="_blank"><span class="label">Facebook</span></a></li>
+								<li><a href=https://www.instagram.com/utcompiegne/?hl=fr class="icon brands fa-instagram alt" target="_blank"><span class="label">Instagram</span></a></li>
+
+							</ul>
+						</section>
+						<p class="copyright">&copy; <a href="https://www.linkedin.com/in/thomas-berthou-70b187147/" target="_blank">Thomas BERTHOU</a> &bull; <a href="https://www.linkedin.com/in/meven-menou/" target="_blank" >Meven MENOU</a> &bull; 2020</p> 
+					</footer>						
+
+
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

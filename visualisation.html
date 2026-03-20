@@ -1,0 +1,192 @@
+<!DOCTYPE HTML>
+<!--
+	Stellar by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+<SCRIPT LANGUAGE="Javascript"> 
+var playerInstalled = 0; 
+MSDetect = "false"; 
+if (navigator.mimeTypes && navigator.mimeTypes.length)
+
+{ 
+x = navigator.mimeTypes['application/x-3dxmlplugin']; 
+if (x && x.enabledPlugin) 
+playerInstalled = 1; 
+} 
+else 
+{ 
+MSDetect = "true"; 
+} 
+</SCRIPT> 
+<SCRIPT LANGUAGE="VBScript"> 
+on error resume next 
+If MSDetect = "true" Then 
+If NOT (IsObject(CreateObject("3DXMLPlugin"))) Then 
+playerInstalled = 0 
+Else 
+playerInstalled = 1 
+End If 
+End If 
+</SCRIPT> 
+<SCRIPT LANGUAGE="Javascript"> 
+if (playerInstalled == 0) 
+{ 
+<!-- 3D XML Player is not installed - > 
+} 
+else 
+{ 
+<!-- 3D XML Player is installed - >
+} 
+</SCRIPT> 
+	<head>
+		<title>Rétro-conception Imprimante 3D</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt">
+							
+								<div class="spotlightcenter">
+
+									<span class="image"><img src="images/main1.jpg" /></span>
+								</div>
+
+								<object type='application/x-3dxmlplugin' id='3DXMLPluginId'>
+<param name='images/discoeasy200.3dxml'
+value='http://www.3DVIA.com/mymodel.3dxml'>
+</object>
+							
+						<h1>PROJET TN 20</h1>
+						<h2>Rétroconception d'une imprimante 3D</h2>
+						<h3>Thomas BERTHOU&bull;Meven MENOU</h3>
+						<p>Dans le cadre de l'UV TN20 A19, un site de rendu de projet est demandé. <br>
+						Vous retrouverez donc dans les pages qui suivent toutes les étapes du travail effectué, que ce soit du choix de projet jusqu'à l'assemblage final.</p>
+					</header>
+<!-- COUCOU TWITTER PTDR SI TU AS VU ça retweet lol p-->
+				<!-- Nav -->
+					
+				<!-- Main --><br><br>
+<div id="main">
+
+						<!-- First Section -->
+							<section id="first" class="main special">
+								<header class="major">
+									<h1>L'équipe projet</h1>
+								</header>
+								<ul class="features">
+									<li>
+										<span class="main image"><img src="images/thomas.jpg" alt="" /></span>
+										<h3>Thomas BERTHOU</h3>
+										<h4>Etudiant en IM01</h4>
+										<h5>Vient d'un Bachelor de Technologie</h5>
+										<p>"Mes précédentes études m'ont permis de cerner mes centres d'intérêt techniques : la conception, la modélisation et l'innovation.De plus, la pédagogique projet me correspond, elle permet d'appliquer et d'approfondir efficacement les compétences acquises en cours, d'où mon choix pour l'UV TN20."</p>
+									</li>
+									<li>
+										<span class="main image"><img src="images/meven.jpg" alt="" /></span>
+										<h3>Meven MENOU</h3>
+										<h4>Etudiant en IM01</h4>
+										<h5>Vient d'un DUT GMP</h5>
+										<p>"Passionné par l'ingénierie mécanique, mon DUT m'a confirmé mon goût pour la conception. J'ai choisi TN20 car j'estime que c'est l'UV minimum à suivre pour qu'un ingénieur puisse participer à des travaux de conception de produit. Que ce soit par pure technique ou en gestion de projet, TN20 nous apporte beaucoup !" </p>
+									</li>
+									
+								</ul>
+	
+							</section>
+
+						
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<h2>Présentation de l'UV TN20</h2>
+							<p>A l'issue de cet enseignement, l'étudiant doit être capable de créer des représentations graphiques numériques afin de supporter la collaboration lors des activités de conception. Cet enseignement permet notamment aux étudiants de maîtriser les bases des logiciels de CAO et la méthodologie "squelette".</p>
+							<ul class="actions">
+								<li><a href=https://demeter.utc.fr/portal/pls/portal30/enseignement.consultation_enseig_dyn.show?p_arg_names=p_code_uv&p_arg_values=TN20&p_arg_names=p_diplo&p_arg_values=ING class="button">Plus d'information sur TN20</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2>Université de Technologie de Compiègne</h2>
+							<dl class="alt">
+								<dt>Addresse</dt>
+								<dd>Rue Roger Couttolenc &bull; 60200 &bull; Compiègne</dd>
+								<dt>Téléphone</dt>
+								<dd>03 44 23 44 23</dd>
+								<dt>Email</dt>
+								<dd>srp@utc.fr</a></dd>
+								<dt>Plan</dt>
+								<dd><a href=https://www.utc.fr/fileadmin/user_upload/SITE-UTC/documents/Documentations/2019/PlanCompletUTC2019.pdf> Cliquez pour voir le plan </a></dd>
+
+							</dl>
+							<ul class="icons">
+								<li><a href=https://twitter.com/utcompiegne?lang=fr class="icon brands fa-twitter alt"><span class="label">Twitter</span></a></li>
+								<li><a href=https://www.facebook.com/utcompiegne/ class="icon brands fa-facebook-f alt"><span class="label">Facebook</span></a></li>
+								<li><a href=https://www.instagram.com/utcompiegne/?hl=fr class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
+
+							</ul>
+						</section>
+						<p class="copyright">&copy; <a href="https://www.linkedin.com/in/thomas-berthou-70b187147/">Thomas BERTHOU</a> &bull; <a href="https://www.linkedin.com/in/meven-menou/">Meven MENOU</a> &bull; 2020</p> 
+					</footer>	
+
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
+<HTML> 
+<BODY> 
+<SCRIPT LANGUAGE="Javascript"> 
+var playerInstalled = 0; 
+MSDetect = "false"; 
+if (navigator.mimeTypes && navigator.mimeTypes.length)
+
+{ 
+x = navigator.mimeTypes['application/x-3dxmlplugin']; 
+if (x && x.enabledPlugin) 
+playerInstalled = 1; 
+} 
+else 
+{ 
+MSDetect = "true"; 
+} 
+</SCRIPT> 
+<SCRIPT LANGUAGE="VBScript"> 
+on error resume next 
+If MSDetect = "true" Then 
+If NOT (IsObject(CreateObject("3DXMLPlugin"))) Then 
+playerInstalled = 0 
+Else 
+playerInstalled = 1 
+End If 
+End If 
+</SCRIPT> 
+<SCRIPT LANGUAGE="Javascript"> 
+if (playerInstalled == 0) 
+{ 
+<!-- 3D XML Player is not installed - > 
+} 
+else 
+{ 
+<!-- 3D XML Player is installed - >
+} 
+</SCRIPT> 
+</BODY> 
+</HTML>
